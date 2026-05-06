@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tasks-container {
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.task {
+    display: grid;
+    grid-template-columns: 1fr 70px 90px;
+    gap: 5px;
+    border: 1px solid black;
+    padding: 15px;
+    background-color: #e8e8e8;
+    border-radius: 10px;
+    align-items: center;
+    transition: transform ease 0.3s, box-shadow ease 0.3s;
+}
+
+.task:hover {
+    transform: translateX(-5px);
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.569);
+}
+
+button {
+    color: black;
+    background: white;
+    border: 3px solid black;
+    font-size: 15px;
+    border-radius: 10px;
+    padding: 5px;
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #8c8c8c;
+}
+button:active {
+    color: #8c8c8c;
+    transform: scale(0.95);
+    background-color: black;
+}
+
+.container {
+    padding: 20px;
+}
+
+.create-task {
+    margin-bottom: 15px;
+    display: grid;
+    grid-template-columns: 1fr 100px;
+    align-items: center;
+    gap: 15px;
+}
+
+input {
+    font-size: 15px;
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+.task {
+    animation: fadeIn 0.3s ease;
+}
+
+.tasks-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task {
+    transition: all 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task.removing {
+    animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+}

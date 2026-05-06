@@ -1,0 +1,65 @@
+body {
+    background-color: #f3f4d8;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.item-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.menu-card {
+    
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    background: #a8cff2ef;
+    padding: 25px 50px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.249);
+    transition: transform ease 0.3s;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.img-div {
+    text-align: center;
+}
+
+button {
+    padding: 8px 15px;
+    font-weight: 700;
+    color: #fb9e3b;
+    border: 3px solid #fb9e3b;
+    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.249);
+    border-radius: 10px;
+    background-color: #f4f4eb;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.active {
+    background-color: #fb9e3b;
+    color: white;
+}
+
+span{
+    color: #434444;
+}
+.title{
+    color: #3f3f3e;
+    font-size: 1.5em;
+}

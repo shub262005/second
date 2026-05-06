@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div>
+
+            <h2>Weather App</h2>
+            <input type="text" placeholder="city name" id="city-input">
+            <button id="search-city-btn">Search</button>
+
+        </div>
+        <p id="loading" class="none">loading ...</p>
+        <div id="result" class="none">
+            <h2><span id="city-name">City Name</span> Weather</h2>
+            <div>
+                <p>Temprature : <span id="temp">0</span> degree Celsius</p>
+                <p>Humidity : <span id="humidity">0</span>% </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

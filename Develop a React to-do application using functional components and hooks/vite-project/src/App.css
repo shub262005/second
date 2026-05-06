@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+}
+
+/* Input + Button section */
+.input-section input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+.input-section button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 4px;
+}
+
+.input-section button:hover {
+  background-color: #45a049;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Each task */
+.task-item {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+/* Completed task style */
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Complete button */
+.complete-btn {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  margin-right: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.complete-btn:hover {
+  background-color: darkblue;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container  ">
+        <div id="quiz-screen" class="quiz-screen screen active">
+            <h2>UI/UX Quiz </h2>
+            <p><span id="current-question">1</span> of <span id="total-question">4</span> question</p>
+            <h3 id="question-text">Question Text</h3>
+            <div id="options-container" class="options-container"><button class="option-btn">option 1</button>
+            <button class="option-btn">option 1</button>
+        <button class="option-btn">option 1</button></div>
+            <button id="next-btn" class="btn">next</button>
+        </div>
+        <div id="result-screen" class="result-screen screen">
+            <h3>UI/UX quiz result</h3>
+            <p><span id="score">0</span>/<span id="total-score">4</span></p>
+            <button id="retry-btn" class="btn">Retry</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

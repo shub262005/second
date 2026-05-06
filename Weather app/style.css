@@ -1,0 +1,32 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 50px;
+    border-radius: 10px;
+    background-color: rgb(238, 237, 237);
+
+}
+
+.active {
+    display: block;
+}
+
+.none {
+    display: none;
+}
+
+input {
+    padding: 8px 10px;
+    font-size: 1.1rem;
+}
+

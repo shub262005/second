@@ -1,0 +1,37 @@
+.app[data-theme="light"] {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --button-bg: #e0e0e0;
+  --button-text: #000000;
+}
+
+.app[data-theme="dark"] {
+  --bg-color: #16171d;
+  --text-color: #f3f4f6;
+  --button-bg: #2e303a;
+  --button-text: #9ca3af;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
